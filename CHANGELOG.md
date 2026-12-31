@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Fix: legal duties (AI Act Art. 26, 27 and 50, GDPR Art. 35) no longer depend on the governance intensity. Intensity sets the internal process only. Added the Art. 111(2) rule for systems already in use and corrected the CV screening example to *enhanced*
 - New templates: *Using AI at work* (one page of staff rules: green, amber, red), *How intake requests are decided* (triage, who decides at each intensity, five possible answers, common conditions), *AI literacy plan* (role-based, written to Art. 4 as amended by Regulation (EU) 2026/1744: take measures to support, no guaranteed level) and *training log* (CSV, opens in the AI Use Case Register)
 - Danish versions in templates/da: AI-politik, Sådan bruger vi AI på arbejdet, Kommissorium for AI-rådet, Anmodning om en ny AI-anvendelse, Sådan behandles anmodninger, Plan for AI-færdigheder
 - AI policy: section 6 uses the amended Art. 4 wording and links the literacy plan and training log; section 5 links the decision path

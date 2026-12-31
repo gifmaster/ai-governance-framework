@@ -37,7 +37,7 @@ For AI agents that use tools and act on systems, see [agent-level controls](../d
 
 ## Governance intensity
 
-Put the two questions together and you get the **governance intensity** of a use case. It decides how much of this framework applies.
+Put the two questions together and you get the **governance intensity** of a use case. It decides the internal process: how much you document, who approves and how often you review. It never removes a [legal duty](#legal-duties-do-not-depend-on-intensity).
 
 | Risk tier ↓ / Oversight level → | 2 AI-Assisted | 3 AI-Collaborative | 4 AI-Embedded | 5 AI-Driven |
 |---|---|---|---|---|
@@ -49,8 +49,18 @@ Put the two questions together and you get the **governance intensity** of a use
 - **Light.** Register entry, AI literacy, follow the AI policy. No formal approval.
 - **Standard.** Intake form, risk classification on record, use case owner named, approval by the AI governance lead.
 - **Enhanced.** Everything in Standard, plus a written assessment (DPIA where personal data is involved), council approval and a review at least every 12 months.
-- **Strict.** Everything in Enhanced, plus all deployer obligations for high-risk systems (Art. 26), a fundamental rights impact assessment where required (Art. 27), and reviews at least every 6 months.
+- **Strict.** Everything in Enhanced, plus reviews at least every 6 months.
 - **Redesign.** A high-risk system needs effective human oversight (Art. 14 and Art. 26(2)), which is very hard to show when the AI acts on its own. This framework therefore treats a high-risk use case at level 5 as a design problem: lower the oversight level before going further.
 - **Stop.** Prohibited under Art. 5. Do not use.
+
+## Legal duties do not depend on intensity
+
+The law attaches duties to what the system is used for and who you are, not to how much it acts on its own. Record these separately from the intensity:
+
+- **High risk.** Every deployer obligation in Art. 26 applies at any oversight level, including when a person reviews every output.
+- **Fundamental rights impact assessment.** Required where Art. 27(1) applies: bodies governed by public law and private providers of public services for Annex III systems (except point 2), and any deployer using a system for credit scoring or for life and health insurance pricing (points 5(b) and 5(c)).
+- **Transparency.** A use case can be high risk and also carry an Art. 50 duty, for example emotion recognition. Record both.
+- **Personal data.** A DPIA is required when GDPR Art. 35 says so, whatever the intensity.
+- **Systems already in use.** A high-risk system placed on the market or put into service before the Chapter III date (2 December 2027 for Annex III, 2 August 2028 for Annex I) is covered only if its design changes significantly from that date (Art. 111(2), as amended by Regulation (EU) 2026/1744). Systems intended for public authorities must comply by 2 August 2030. Confirm this with legal before relying on it.
 
 Use the [EU AI Act Risk Check](https://ai-act-risk-check.streamlit.app) to find the risk tier, and the [use case intake template](../templates/use-case-intake.md) to record the oversight level. The [AI Use Case Register](https://ai-use-case-register.streamlit.app) calculates the intensity for you and flags entries where the recorded intensity is wrong.

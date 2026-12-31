@@ -52,11 +52,11 @@ Governance work goes into the backlog as **enablers**, sized and prioritised lik
 |---|---|
 | Update AI register entry | All intensities |
 | Vendor documentation and data processing review | Standard and up |
-| DPIA | Enhanced and up, when personal data is involved |
+| DPIA | When GDPR Art. 35 requires it; by default at Enhanced and up with personal data |
 | Human oversight design: who reviews what, how often, how to stop | Level 3 and up |
 | Logging set up and retention checked (at least six months for high-risk) | Level 3 and up |
-| Fundamental rights impact assessment | Strict, when Art. 27 applies |
-| Worker information before go-live | Strict, at the workplace |
+| Fundamental rights impact assessment | When Art. 27(1) applies, at any intensity |
+| Worker information before go-live | High-risk AI at the workplace, at any intensity |
 | Overseer training | Level 3 and up |
 
 Ready-made backlog items are in [templates/backlog-items.md](../templates/backlog-items.md).
@@ -96,7 +96,7 @@ Add AI items to the team's Definition of Done, scaled by intensity:
 | Human oversight works as designed, including the stop option | | | ✓ | ✓ |
 | Required assessments are completed and filed | | | ✓ | ✓ |
 | AI Council approval recorded | | | ✓ | ✓ |
-| Affected workers and people informed | | | | ✓ |
+| Affected workers and people informed, where Art. 26(7) or 26(11) applies | ✓ | ✓ | ✓ | ✓ |
 
 ### Roles in the team
 

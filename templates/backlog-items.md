@@ -75,7 +75,7 @@ Ready-to-copy enablers for the [agile playbook](../playbook/agile-governance.md)
 - Assessment covers the process, affected groups, risks of harm, oversight measures and actions if risks materialise
 - Result notified to the market surveillance authority where required
 
-*Intensity: strict, for public bodies and for credit or life and health insurance use cases*
+*When: a high-risk use case where Art. 27(1) applies, at any intensity*
 
 ---
 
@@ -87,7 +87,7 @@ Ready-to-copy enablers for the [agile playbook](../playbook/agile-governance.md)
 - Information given before go-live, in line with collective agreements
 - Record of when and how in the AI system record
 
-*Intensity: strict, workplace use*
+*When: high-risk AI used at work, at any intensity*
 
 ---
 

@@ -20,7 +20,7 @@ Regulation (EU) 2024/1689, as amended by the Digital Omnibus on AI, Regulation (
 | Keep logs for at least six months | Art. 26(6) | 2 Dec 2027 | AI system record, oversight controls |
 | Inform workers before using high-risk AI at work | Art. 26(7) | 2 Dec 2027 | Intake form, go-live checklist |
 | Inform people affected by high-risk decisions | Art. 26(11) | 2 Dec 2027 | AI system record |
-| Fundamental rights impact assessment (public bodies, credit, life and health insurance) | Art. 27 | 2 Dec 2027 | Strict intensity, RACI |
+| Fundamental rights impact assessment (public bodies, credit, life and health insurance) | Art. 27 | 2 Dec 2027 | AI system record, RACI |
 | Explain individual decisions on request | Art. 86 | 2 Dec 2027 | AI system record |
 
 If you **build** an AI system, or substantially modify one, or put your name on it, you may become a **provider** (Art. 25) with a much longer list of obligations (Arts. 9 to 17, 43, 49, 72, 73). Get legal advice before that happens.

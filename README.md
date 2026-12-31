@@ -31,7 +31,7 @@ Most AI governance material is written for large enterprises with compliance dep
 |---|---|---|---|---|
 | Human-Only | AI-Assisted | AI-Collaborative | AI-Embedded | AI-Driven |
 
-Put them together and you get the **governance intensity**: light, standard, enhanced, strict, or stop. A meeting summary tool gets a register entry. A CV screening tool gets the full set of controls. Nobody wastes time on paperwork that does not reduce risk.
+Put them together and you get the **governance intensity**: light, standard, enhanced, strict, or stop. A meeting summary tool gets a register entry. A CV screening tool gets a written assessment and council approval, plus every legal duty that comes with high-risk use. Nobody wastes time on paperwork that does not reduce risk.
 
 **Five dimensions keep it complete.** Governance, People, Process, Technology and Culture. A policy without trained people, or an approval step without a place to record it, does not work. ([more](framework/02-dimensions.md))
 
